@@ -1,3 +1,4 @@
+// A quiet revision keeps the original voice intact.
 // One cat, one line, no room for a second opinion.
 // Tempe earned every clause of this the hard way.
 import { mkdirSync, writeFileSync } from "node:fs";
